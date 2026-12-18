@@ -1,4 +1,4 @@
-# House-price-prediction-project-
+#House-price-prediction-project-
 #What I did
 - Explored the data (missing values, outliers, correlations)
 - Built a preprocessing pipeline (median imputation, scaling, one-hot encoding)
